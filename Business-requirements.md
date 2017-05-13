@@ -1,4 +1,5 @@
 * Controling information about customer
 * Controling information about cars
-* Opportunity to rent a car for custom period
+* Controling information about bookings
+* Opportunity to rent a car for any period
 * Friendly interface
