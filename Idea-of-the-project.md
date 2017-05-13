@@ -1,1 +1,1 @@
-Car Rental Management System is a system,that helps administrators of car rental companies easily register new bookings of cars.
+Car Rental Management System  is designed so as to be used by car rental companies specializing in renting cars to customers. Using this system managers can view available cars, orders, customer profiles and snformation about cars.
