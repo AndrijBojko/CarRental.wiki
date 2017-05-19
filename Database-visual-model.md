@@ -1,1 +1,1 @@
-![](https://ibb.co/bChzJF)
+[[https://github.com/AndrijBojko/CarRental/blob/master/CarRental/CarRental.UI/Images/out_ico.png|alt=octocat]]
