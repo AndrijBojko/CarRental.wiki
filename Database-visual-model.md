@@ -1,1 +1,1 @@
-[[https://github.com/AndrijBojko/CarRental/blob/master/CarRental/CarRental.UI/Images/out_ico.png|alt=octocat]]
+[[https://github.com/AndrijBojko/CarRental/blob/master/dbVisualModel.png|alt=octocat]]
