@@ -1,7 +1,7 @@
 * Add new booking
 * Show customer information
-* Search customer by name
+* Show all active orders
 * Show car information
-* Show cars by categories
+* Show cars by type
 * Add, modify and delete customer information
 * Add, modify and delete car information
