@@ -4,6 +4,7 @@ For using “Car Rental System” you should perform the following steps:
 - MS Visual Studio 2015
 - MS SQL Server 2014 Express
 - MS SQL Management Studio 2014
+
 Open Management Studio and connect to server with “Windows authentication” or “SQL Server authentication”. 
 
 2.	 Open folder “CarRental.DataBase”. Open files “Create.sql”, “Insert.sql”. Execute these files in the order: “Create.sql” ,“Insert.sql” in “Microsoft Server Management Studio” (press F5). 
